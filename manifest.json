@@ -1,7 +1,7 @@
 {
   "format_version": 1,
-  "row_count": 335707,
-  "latest_timestamp_utc": "2026-11-29T00:00:00+00:00",
+  "row_count": 336571,
+  "latest_timestamp_utc": "2026-11-29T04:00:00+00:00",
   "columns": [
     "observation_id",
     "city",
@@ -43,9 +43,9 @@
   ],
   "snapshot": {
     "path": "weather_dataset.csv.gz",
-    "sha256": "386167852d6d7185b346c5d8eb5e68e98a3faa113db3a7e33b829eb7c26da309",
-    "csv_sha256": "decb6eb314127e0f5a32be4fe8a6e6781a494dde9da77cff5ebeae2618ed8130",
-    "csv_bytes": 113162237
+    "sha256": "aff63988f46354ce3ecffef2bbae1eac4f768debde9446dc7bb17a5629d7ee79",
+    "csv_sha256": "eb0d5a48bb0fcf86b4ce882507afe88af88a7f8ea96c81941cbd7d43818473fc",
+    "csv_bytes": 113453441
   },
   "daily_files": [
     {
@@ -955,8 +955,8 @@
     },
     {
       "path": "daily/2026/11/2026-11-29.csv",
-      "sha256": "14f03d33f31a7690ee33c78047f45f80bb62e61d293b10498ab210cf424702cb",
-      "bytes": 73661
+      "sha256": "f616ba55828e4403162c0e750e6e90ee0886dd0a8fe549b546f1c50b15c44be1",
+      "bytes": 364865
     }
   ]
 }
